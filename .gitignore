@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# React / Node
+node_modules/
+dist/
+
+# Vector DB / uploads
+vectorstore/
+uploads/
+
+# Mac
+.DS_Store
+
+# VS Code
+.vscode/
